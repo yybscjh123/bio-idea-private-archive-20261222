@@ -1,3 +1,16 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/art/cover-dark.png">
+  <img width="100%" src="./.github/art/cover-light.png" alt="bio-idea · 2026 年 12 月 22 日的历史版本">
+</picture>
+
+**这是早期版本。新用户请前往 [bio-idea 主项目 ↗](https://github.com/yybscjh123/bio-idea)**
+
+这里保留了三份研究方法指南和八个来源的检索脚本。主项目另含七个研究模块、安装检查和离线测试。两个版本都使用 `bio-idea` 作为技能名，请分别存放，以免覆盖。
+
+<sub>Historical snapshot · [Current documentation and support](https://github.com/yybscjh123/bio-idea)</sub>
+
+---
+
 # bio-idea · 生物学科研选题
 
 **从一个感兴趣的现象，走到一个能用数据回答的问题。**
